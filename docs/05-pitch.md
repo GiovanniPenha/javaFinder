@@ -71,4 +71,4 @@ Isso permite uma experiência mais simples e adequada para iniciantes, funcionan
 
 O link será adicionado após a gravação do pitch.
 
-**[Link do vídeo]**
+Não realizado. A demonstração do agente foi realizada localmente durante o desenvolvimento do projeto.

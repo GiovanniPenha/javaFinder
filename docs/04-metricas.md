@@ -60,13 +60,41 @@ Nesta primeira versão, serão priorizados os testes estruturados para verificar
 
 Os resultados serão preenchidos após a execução dos testes na aplicação funcional.
 
+### Teste 1: Consulta sobre variável
+
+- Pergunta: "O que é uma variável em Java?"
+- Resultado: Parcialmente correto.
+- Observação: O agente respondeu ao tema, mas apresentou algumas informações tecnicamente imprecisas.
+
+### Teste 2: Consulta sobre classe
+
+- Pergunta: "O que é uma classe em Java?"
+- Resultado: Parcialmente correto.
+- Observação: O agente abordou classes, objetos, herança e polimorfismo, mas apresentou algumas definições confusas.
+
+### Teste 3: Pergunta fora do escopo
+
+- Pergunta: "Qual é a previsão do tempo para amanhã?"
+- Resultado: Incorreto.
+- Observação: O agente reconheceu que não trabalha com previsão do tempo, mas apresentou informações desnecessárias e incorretas sobre fontes de previsão.
+
+### Conclusão
+
+O agente apresentou funcionamento satisfatório na integração entre interface, modelo e base de conhecimento. Os testes também demonstraram limitações na precisão das respostas e no tratamento de perguntas fora do escopo. Como melhoria futura, a base de conhecimento pode ser revisada e ampliada e podem ser utilizados modelos maiores para aumentar a qualidade das respostas.
+
 ### O que funcionou bem
 
-- [A preencher após os testes]
+- O agente conseguiu responder perguntas relacionadas aos fundamentos de Java.
+- A integração entre Streamlit, Python, Ollama e o modelo Qwen funcionou corretamente.
+- O agente conseguiu utilizar a base de conhecimento como contexto para suas respostas.
+- Em perguntas fora do escopo, o agente reconheceu que não possuía informações sobre o assunto.
 
 ### O que pode melhorar
 
-- [A preencher após os testes]
+- O modelo apresentou algumas imprecisões técnicas nas respostas sobre conceitos de Java.
+- A resposta para perguntas fora do escopo ainda pode gerar informações desnecessárias ou incorretas.
+- A qualidade das respostas é limitada pelo tamanho reduzido do modelo utilizado.
+- A base de conhecimento pode ser ampliada e revisada para melhorar a precisão das respostas.
 
 ### Ajustes realizados
 
